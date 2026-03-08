@@ -1,0 +1,1 @@
+Start-Process "pinggy.exe" "-p 443 -R0:127.0.0.1:42234 TE5L4FmeNFw+udp@free.pinggy.io"
